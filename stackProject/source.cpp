@@ -170,20 +170,20 @@ public:
 };
 
 int main() {
-	List<char> lst;
-	lst.Add('H');
-	lst.Add('e');
-	lst.Add('l');
-	lst.Add('l');
-	lst.Add('o');
+	List<char> lists;
+	lists.Add('H');
+	lists.Add('e');
+	lists.Add('l');
+	lists.Add('l');
+	lists.Add('o');
 	cout << "Original list: ";
-	lst.Print();
+	lists.Print();
 	cout << "Inserting 'X' at position 2...\n";
-	lst.Push('X', 2);
+	lists.Push('X', 2);
 	cout << "List after insertion: ";
-	lst.Print();
+	lists.Print();
 	char searchChar = 'X';
-	int pos = lst.Find(searchChar);
+	int pos = lists.Find(searchChar);
 	if (pos != 0) {
 		cout << "Element '" << searchChar << "' found at position: " << pos << "\n";
 	}
